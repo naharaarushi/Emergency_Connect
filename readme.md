@@ -210,11 +210,11 @@ https://emergencycalldeployed-gvybmfheowhghrazvugimh.streamlit.app
 
 # 👥 Team
 
-**Devansh Kumar**  
-Machine Learning & Multimodal Fusion
-
 **Arushi Kumari**  
 Machine Learning & Natural Language Processing Model
+
+**Devansh Kumar**  
+Machine Learning & Multimodal Fusion
 
 **Warisha**  
 Frontend & Website Interface
